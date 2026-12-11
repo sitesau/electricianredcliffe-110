@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1179,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-110",
+  "project": "electrical-services-redcliffe-budget-tips-eec0714bc9a8cf1dfc56d",
+  "parent_t1_ref": "electricianredcliffe-154",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe budget tips",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-110/",
+  "tier": "T2",
+  "writeback_nonce": "d3a725bcbde0c3cb",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrical-services-redcliffe-local-options-compared-bb215a8f6d/",
+      "anchor": "Electrical Services Redcliffe Local Options Compared: Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
